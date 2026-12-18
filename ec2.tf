@@ -5,3 +5,4 @@ resource "aws_instance" "git" {
   tags = {
     Name = "Gitinstance"
   }
+}
